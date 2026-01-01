@@ -2,7 +2,7 @@ import logging as lg
 import time
 
 
-def f_it(n):
+def fib_it(n):
     """Итеративная функция Фибоначчи"""
     a, b = 0, 1
     for _ in range(n):
@@ -10,19 +10,12 @@ def f_it(n):
     return a
 
 
-def f_rec(n):
-    """Рекурсивная (медленная) функция Фибоначчи"""
-    if n <= 1:
-        return n
-    return f_rec(n - 1) + f_rec(n - 2)
-
-
 # кэш для оптимизированной рекурсии
 _cache = {0: 0, 1: 1}
 
-def f_rec_f(n):
+def fib_rec(n):
     """Рекурсивная функция с мемоизацией"""
     if n in _cache:
         return _cache[n]
-    _cache[n] = f_rec_f(n - 1) + f_rec_f(n - 2)
+    _cache[n] = fib_rec(n - 1) + fib_rec(n - 2)
     return _cache[n]
