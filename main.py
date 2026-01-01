@@ -17,11 +17,11 @@ r1 = f_it(n)
 t2 = time.perf_counter()
 lg.info(f"iterative fib({n}) = {r1}, time = {t2 - t1:.6f} s")
 
-# # --- Рекурсивная медленная ---
-# t3 = time.perf_counter()
-# r2 = f_rec(n)
-# t4 = time.perf_counter()
-# lg.info(f"recursive slow fib({n}) = {r2}, time = {t4 - t3:.6f} s")
+# --- Рекурсивная медленная ---
+t3 = time.perf_counter()
+r2 = f_rec(n)
+t4 = time.perf_counter()
+lg.info(f"recursive slow fib({n}) = {r2}, time = {t4 - t3:.6f} s")
 
 lg.info("\n=== Задача 2 — Рекурсивная сумма вложенных списков ===")
 
